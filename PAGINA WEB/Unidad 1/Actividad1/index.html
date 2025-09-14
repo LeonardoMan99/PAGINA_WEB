@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad RV</title>
+    <link rel="stylesheet" href="estilos/estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+    <section class="hero">
+        <img src="imagenes/imagen 2.webp" class="card-img-top" alt="...">
+    </section>
+    <h3>Actividad</h3>
+    <p>Lee cada pregunta y selecciona la opción correcta. Luego responde las preguntas abiertas.</p>
+
+    <div class="respuesta">
+        <label>1. La Realidad Virtual (RV) es…</label>
+        <select id="q1">
+            <option value="">Selecciona una opción</option>
+            <option>a) Un videojuego específico con muchos niveles.</option>
+            <option>b) Un entorno digital interactivo que ofrece una experiencia inmersiva mediante accesorios como
+                cascos o gafas.</option>
+            <option>c) Una técnica para editar fotos en tiempo real.</option>
+            <option>d) Una aplicación móvil que añade textos a imágenes.</option>
+        </select>
+    </div>
+
+    <div class="respuesta">
+        <label>2. Una característica principal de la RV es…</label>
+        <select id="q2">
+            <option value="">Selecciona una opción.</option>
+            <option>a) Que te aísla del entorno real y favorece una experiencia en primera persona.</option>
+            <option>b) Que superpone elementos digitales sobre el mundo real sin aislarlo.</option>
+            <option>c) Que no utiliza ningún accesorio.</option>
+            <option>d) Que solo se usa en medicina.</option>
+        </select>
+    </div>
+
+    <div class="respuesta">
+        <label>3. En medicina, según el texto, la RV se plantea inicialmente para…</label>
+        <select id="q3">
+            <option value="">Selecciona una opción.</option>
+            <option>a) Diagnóstico automático por voz y recetas electrónicas.</option>
+            <option>b) Simulaciones de cirugía y formación de estudiantes.</option>
+            <option>c) Controlar robots domésticos en hospitales.</option>
+            <option>d) Edición genética en tiempo real.</option>
+        </select>
+    </div>
+
+    <div class="respuesta">
+        <label>4. Una diferencia clave entre RA y RV es que la Realidad Aumentada (RA)…</label>
+        <select id="q4">
+            <option value="">Selecciona una opción</option>
+            <option>a) Superpone elementos digitales sobre objetos reales y no aísla al usuario del entorno.</option>
+            <option>b) Siempre requiere casco o gafas que bloqueen la realidad.</option>
+            <option>c) Es más inmersiva que la RV.</option>
+            <option>d) Sustituye completamente la realidad.</option>
+        </select>
+    </div>
+
+    <div class="respuesta">
+        <label>5. ¿Cuál es falsa según el texto?</label>
+        <select id="q5">
+            <option value="">Selecciona una opción</option>
+            <option>a) La RA combina realidad y elementos digitales.</option>
+            <option>b) Los videojuegos basados en RA han generado grandes beneficios.</option>
+            <option>c) La RV solo se aplica al entretenimiento y no a la educación.</option>
+            <option>d) La RV puede usarse en simulaciones de conducción.</option>
+        </select>
+    </div>
+
+    <!-- Preguntas abiertas -->
+    <div class="respuesta">
+        <label>6. Menciona tres sectores (aparte de videojuegos) donde la RV está aportando avances y explica un uso
+            concreto en cada uno</label>
+        <input type="text" id="resp6">
+    </div>
+
+    <div class="respuesta">
+        <label>7. Explica con tus palabras la diferencia entre RV y RA e incluye un ejemplo realista de cada una</label>
+        <input type="text" id="resp7">
+    </div>
+
+    <button onclick="verificar()">Verificar respuestas</button>
+    <p id="resultado"></p>
+
+    <script src="js/js.js"></script>
+
+    <div class="botones-navegacion">
+        <button class="boton-navegacion" onclick="location.href='../index.html'">Volver a la Unidad</button>
+        <br>
+        <button class="boton-navegacion" onclick="location.href='../../Inicio/index.html'">Inicio</button>
+    </div>
+</body>
+
+</html>
+</body>
+
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad IA </title>
+  <link rel="stylesheet" href="estilos/estilos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <h1>Actividad: Reflexiona sobre la Realidad Virtual (RV) y su futuro</h1>
+  <figure class="img">
+    <img src="vista/img/RV.png" alt="Visor de realidad virtual">
+  </figure>
+  <p>Lee atentamente el texto proporcionado sobre aplicaciones, tecnologías de próxima generación, plataformas con IA e
+    infraestructura de la Realidad Virtual. Luego, responde con tus propias palabras las siguientes preguntas abiertas.
+  </p>
+
+  <div class="pregunta">
+    <label for="respuesta1">1. ¿Por qué es importante considerar la RV como una herramienta al servicio de metas
+      (aprender, rehabilitar, diseñar) y no como un fin en sí mismo? Menciona ejemplos de educación, salud o
+      trabajo.</label><br>
+    <textarea id="respuesta1"></textarea>
+  </div>
+
+  <div class="pregunta">
+    <label for="respuesta2">2. ¿Cómo podrían la realidad mixta (passthrough a color y SLAM) y la interacción con
+      manos/cuerpo
+      completo mejorar tareas profesionales o educativas? Da un ejemplo concreto (p. ej., arquitectura, clínicas,
+      talleres).</label><br>
+    <textarea id="respuesta2"></textarea>
+  </div>
+
+  <div class="pregunta">
+    <label for="respuesta3">3. Explica cómo el seguimiento ocular, el enfoque varifocal y el foveated rendering pueden
+      cambiar la experiencia de estudio o trabajo dentro del visor. ¿Qué ventajas y limitaciones ves?</label><br>
+    <textarea id="respuesta3"></textarea>
+  </div>
+
+  <div class="pregunta">
+    <label for="respuesta4">4. La IA generativa y los estándares abiertos (OpenXR/WebXR) prometen acelerar la creación y
+      reutilización de contenido. Diseña una actividad (clase, museo o simulacro) que combine escenas generadas, NPCs y
+      contenido volumétrico.</label><br>
+    <textarea id="respuesta4"></textarea>
+  </div>
+
+  <div class="pregunta">
+    <label for="respuesta5">5. La RV capta datos biométricos (mirada, postura, expresión) y usa analítica para medir
+      desempeño. ¿Qué medidas propones para privacidad, seguridad, consentimiento y diseño saludable (límites,
+      anti-mareo,
+      descansos)?</label><br>
+    <textarea id="respuesta5"></textarea>
+  </div>
+
+  <div class="pregunta">
+    <label for="respuesta6">6. Con 5G/6G, edge computing y modelos “VR-as-a-service” se espera mayor adopción. ¿Qué
+      oportunidades ves para sesiones multiusuario y gemelos digitales en sectores como salud, seguridad, turismo o
+      accesibilidad? ¿Qué riesgos habría que mitigar?</label><br>
+    <textarea id="respuesta6"></textarea>
+  </div>
+
+
+  <button onclick="revisarRespuestas()">Guardar respuestas</button>
+
+  <button onclick="verRespuestas()">Ver respuestas guardadas</button>
+
+  <script>
+    function verRespuestas() {
+      const datos = JSON.parse(localStorage.getItem("respuestasFormularioIA"));
+      if (datos) {
+        alert("Respuestas guardadas:\n" + Object.entries(datos).map(([k, v]) => `${k}: ${v}`).join("\n"));
+      } else {
+        alert("No hay respuestas guardadas.");
+      }
+    }
+  </script>
+
+  <div id="resultados" class="resultado"></div>
+  <script src="js/js.js"></script>
+
+  <div class="botones-navegacion">
+    <button class="boton-navegacion" onclick="location.href='../index.html'">Volver a la Unidad</button>
+    <br>
+    <button class="boton-navegacion" onclick="location.href='../../Inicio/index.html'">Inicio</button>
+  </div>
+
+</body>
+
+</html>
+</body>
+
+</html>

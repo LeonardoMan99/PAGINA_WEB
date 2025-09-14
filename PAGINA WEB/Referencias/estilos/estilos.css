@@ -1,0 +1,169 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Trirong', serif;
+  background: #FFFFFF;
+}
+
+.titulo,
+h1 {
+  font-family: 'Enriqueta', serif;
+}
+
+.subtitulo,
+h2 {
+  font-family: 'Arapey', serif;
+}
+
+.parrafo,
+p {
+  font-family: 'Trirong', serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background: #FFFFFF;
+}
+
+header nav ul li:nth-child(6) > a {
+  position: relative;
+  color: #3810FF; 
+  font-weight: bold;
+}
+
+header nav ul li:nth-child(6) > a::after {
+  content: '';
+  display: block;
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 5px;
+  background: #3810FF;
+  border-radius: 2px;
+}
+
+/* Evita la línea morada en submenús */
+header nav ul li ul.submenu a::after {
+  display: none !important;
+  content: none !important;
+}
+
+nav ul {
+  margin: 15px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav ul li {
+  position: relative;
+}
+
+nav ul li a {
+  display: block;
+  text-decoration: none;
+  font-weight: bold;
+  color: #3810FF;
+  padding: 15px;
+  border: 1px solid transparent;
+  transition: background 0.3s, border 0.3s;
+  margin: 0;
+  font-family: 'Arapey', serif;
+}
+
+nav ul li a:hover {
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+}
+
+nav ul li ul.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin: 0;
+  background: white;
+  border: 1px solid #ccc;
+  padding: 0;
+  list-style: none;
+  flex-direction: column;
+  min-width: 200px;
+  z-index: 100;
+}
+
+nav ul li:hover>ul.submenu,
+nav ul li ul.submenu:hover {
+  display: flex;
+}
+
+nav ul li ul.submenu li a {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  display: block;
+  font-family: 'Arapey', serif;
+}
+
+nav ul li ul.submenu li a:last-child {
+  border-bottom: none;
+}
+
+.active {
+  border-bottom: 3px solid #3810FF;
+}
+
+.btn-ayuda {
+  background: #00FF84;
+  padding: 5px 10px;
+  border-radius: 10px;
+  color: #000;
+  text-decoration: none;
+  font-family: 'Arapey', serif;
+}
+
+h2 {
+  font-family: 'Enriqueta', serif;
+  color: #000;
+  font-size: 2.3em;
+  text-align: center;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+
+.referencias-section {
+    max-width: 900px; /* Ancho máximo para que no se extienda demasiado */
+    margin: 40px auto 60px auto; /* Separación vertical y centrado */
+    padding: 20px 25px;
+    background-color: #f9f9f9; /* Fondo claro para diferenciar */
+    border: 2px solid #ccc; /* Borde sutil */
+    border-radius: 8px;
+    font-family: 'Enriqueta', serif; /* Fuente acorde a las que usas */
+    color: #333;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.referencias-section h2 {
+    font-family: 'Arapey', serif;
+    font-size: 1.8rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #2c3e50;
+    padding-bottom: 6px;
+}
+
+.referencias-section ul {
+    list-style-type: decimal;
+    padding-left: 20px;
+}
+
+.referencias-section ul li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+    font-size: 1rem;
+}
+
+
